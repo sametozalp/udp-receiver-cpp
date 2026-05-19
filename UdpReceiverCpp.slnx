@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="UdpReceiverCpp/UdpReceiverCpp.vcxproj" Id="df0aa3b7-7de8-4ca9-848d-afc5c3bc963a" />
+</Solution>
